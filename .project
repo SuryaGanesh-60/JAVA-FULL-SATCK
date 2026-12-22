@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>javaintroduction</name>
+=======
+	<name>com.jdbc.da</name>
+>>>>>>> branch 'master' of https://github.com/SuryaGanesh-60/JAVA-FULL-SATCK
 	<comment></comment>
 	<projects>
 	</projects>
