@@ -42,12 +42,11 @@ public class TestSchool {
 				} else if (o1.fee > o2.fee) {
 					return -1;
 				}
-
 				return 0;
 			}
 		};
 
-		Collections.sort(s,c);
+		Collections.sort(s, c);
 
 		for (School f : s) {
 

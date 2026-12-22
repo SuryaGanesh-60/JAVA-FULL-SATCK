@@ -34,7 +34,6 @@ public class TestMobile {
 		
 		Collections.sort(m);
 		
-		
 		for(Mobile e:m) {
 			System.out.println(e);
 		}
